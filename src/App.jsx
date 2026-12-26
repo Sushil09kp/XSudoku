@@ -76,7 +76,7 @@ function App() {
   return (
     <main className="card">
       <h1>Sudoku Validator</h1>
-      <p className="subtitle">Enter numbers 1–9 and validate the board.</p>
+      <p className="subtitle">Enter numbers 1-9 and validate the board.</p>
 
       <div className="board">
         {board.map((line, r) =>
